@@ -1,0 +1,59 @@
+
+[detection]
+	#Range: -64 ~ 320
+	minCasterY = 100
+	#Range: 1 ~ 384
+	minCasterDistance = 67
+	#Range: 1 ~ 384
+	maxCasterSearchDistance = 192
+	#Range: 0 ~ 15
+	shadowSkyLightThreshold = 14
+	#Range: 1 ~ 64
+	nearbySunRadius = 12
+	#Range: 1 ~ 64
+	nearbySunSamples = 16
+	#Range: 1 ~ 64
+	requiredSunlitSamples = 4
+	#Range: 0.0 ~ 1.0
+	minAirGapRatio = 0.9
+	requireOpenSurface = false
+	requireSolidGroundBelow = false
+	#Range: 0 ~ 32
+	maxReceiverDepthBelowSurface = 3
+	#When onlyNaturalTerrainCasters is false, low-skylight receivers within this many blocks of the terrain surface are fixed without an expensive vertical caster scan.
+	#Range: 0 ~ 384
+	surfaceShadowMaxDepth = 16
+	#Radius for heightmap-based nearby caster detection. This catches sky-island shadows whose blocker is not directly above the receiver column.
+	#Range: 0 ~ 512
+	nearbyCasterSearchRadius = 128
+	#Number of sampled columns used by nearby caster detection. Higher catches more irregular islands; lower is faster.
+	#Range: 0 ~ 512
+	nearbyCasterSamples = 64
+	onlyNaturalTerrainCasters = false
+	allowPlayerBuiltPlatforms = true
+	#Modded block namespaces that count as natural terrain casters when onlyNaturalTerrainCasters is true.
+	casterNamespaceAllowlist = ["flying_stuff"]
+	dimensionAllowlist = ["minecraft:overworld"]
+	dimensionDenylist = ["minecraft:the_nether", "minecraft:the_end"]
+	#Stub only. No real chunk light data is modified by this mod.
+	experimentalRealLightMode = false
+
+[performance]
+	cacheEnabled = true
+	#Range: 1 ~ 12000
+	cacheExpireTicks = 600
+	#Range: 1 ~ 384
+	maxVerticalScanPerCheck = 192
+	#Range: 1 ~ 100000
+	maxServerChecksPerTick = 100000
+	#Range: 1 ~ 100000
+	maxClientChecksPerFrame = 100000
+	#Range: 1 ~ 1024
+	visualFixDistance = 1024
+
+[debug]
+	enableDebugOverlay = false
+	showFixedPositions = false
+	logDeniedSpawns = false
+	logDetectionFailures = false
+

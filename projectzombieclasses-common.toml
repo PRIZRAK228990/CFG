@@ -1,0 +1,47 @@
+
+#Project Zombie Classes loadout IDs.
+#The server is authoritative; client values are only used before a server preview arrives.
+[loadouts]
+	#TaCZ gun/content ID, not an item registry ID.
+	#Verified default: the TaCZ Rhino 357 revolver.
+	#Its ammunition is derived from the loaded TaCZ gun data so it always matches.
+	duelantGunId = "tacz:rhino357"
+	#Registry ID of the LesRaisins generic melee item.
+	#Verified from the ChaosCraft fire_axe index: lrtactical:melee.
+	berserkerMeleeBaseItemId = "lrtactical:melee"
+	#LesRaisins melee/content ID.
+	#Verified ChaosCraft Apocalyptic Arsenal ID: lrtactical:fire_axe.
+	berserkerMeleeId = "lrtactical:fire_axe"
+	#Normal item registry ID used if the configured melee content is unavailable.
+	berserkerFallbackItemId = "minecraft:iron_axe"
+	#Registry ID of the LesRaisins generic throwable item.
+	#Verified installed default: lrtactical:throwable.
+	grenadierThrowableBaseItemId = "lrtactical:throwable"
+	#LesRaisins throwable/content ID for the Grenadier's M67.
+	#Verified in LesRaisins Tactical 0.4.3.
+	grenadierM67Id = "lrtactical:m67"
+	#LesRaisins throwable/content ID for the second grenade type.
+	#Verified default: the Flash Grenade from LesRaisins Tactical 0.4.3.
+	grenadierSecondGrenadeId = "lrtactical:flash_grenade"
+	#Normal registry ID for the Zombie Infection Vaccine item.
+	#Verified directly in cure-2.0.2-forge-1.20.1.jar as cure:vaccine.
+	doctorCureItemId = "cure:vaccine"
+	#TaCZ gun/content ID for the Hunter.
+	#Verified in the installed TaCZ Default Gun Pack: tacz:kar98.
+	hunterGunId = "tacz:kar98"
+	#Expected TaCZ ammo/content ID for the Hunter's rifle.
+	#Verified in kar98_data.json: tacz:792x57. The loadout is rejected if the loaded gun uses different ammo.
+	hunterAmmoId = "tacz:792x57"
+	#TaCZ gun/content ID for the Anti-Tank class.
+	#Verified in the installed TaCZ Default Gun Pack: tacz:rpg7.
+	antiTankGunId = "tacz:rpg7"
+	#Expected TaCZ ammo/content ID for the RPG-7.
+	#Verified in rpg7_data.json: tacz:rpg_rocket. The loadout is rejected if the loaded gun uses different ammo.
+	antiTankAmmoId = "tacz:rpg_rocket"
+	#Registry ID of the LesRaisins generic melee item used for the Dagger.
+	#Verified in LesRaisins Tactical 0.4.3: lrtactical:melee.
+	assassinMeleeBaseItemId = "lrtactical:melee"
+	#LesRaisins melee/content ID for the Assassin's Dagger.
+	#Verified in LesRaisins Tactical 0.4.3: lrtactical:dagger.
+	assassinMeleeId = "lrtactical:dagger"
+

@@ -1,0 +1,22 @@
+
+[compatibility]
+	#Enable LRTactical sound compatibility with TACZ Tweaks.
+	enableTaczTweaksCompat = true
+	#Enable damage-free flashbang and Molotov hit confirmation for TACZ Hitmarker.
+	enableHitmarkerCompat = true
+	#When Explosive Enhancement is installed, suppress LRTactical's extra grenade explosion particles so Explosive Enhancement controls the visual effect.
+	enableExplosiveEnhancementCompat = true
+
+[hud]
+	#Show icons and off-screen direction arrows for whitelisted throwables and the fixed Molotov indicator.
+	enableGrenadeIndicator = true
+	#LRTactical throwable data ids that may show a grenade indicator.
+	#Remove an id to hide that throwable; add another valid namespace:path id to allow it.
+	#Molotov is intentionally handled separately with a fixed two-block fire indicator.
+	grenadeIndicatorThrowableIds = ["lrtactical:m67", "lrtactical:rgn", "lrtactical:flash_grenade", "lrtactical:smoke_grenade"]
+
+[gameplay]
+	#Skip the post-throw hold, re_draw animation, and LRTactical throwable cooldown
+	#so the next grenade can be prepared immediately. This must be enabled on the server.
+	enableFastGrenadeSwap = true
+

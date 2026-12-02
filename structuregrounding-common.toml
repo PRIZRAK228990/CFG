@@ -1,0 +1,25 @@
+
+[structures]
+	enabled = true
+	#Max depth below natural surface. -1 = no limit.
+	#Range: -1 ~ 512
+	max_depth = -1
+	#KEEP, ADAPT (keep in grassy biomes) or ALWAYS.
+	#Allowed Values: KEEP, ADAPT, ALWAYS
+	path_mode = "ADAPT"
+	clear_unsupported_plants = true
+	gravity_support = true
+	excluded_namespaces = []
+	excluded_structures = []
+
+#Structure Generation Improver compat.
+[sgi]
+	enabled = true
+	#Range: 1 ~ 16
+	filler_depth = 3
+
+[palette]
+	variety = true
+	#Range: 0.01 ~ 1.0
+	variant_min_share = 0.15
+
