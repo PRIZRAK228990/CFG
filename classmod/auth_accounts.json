@@ -1,0 +1,12 @@
+{
+  "accounts": {
+    "335d5dd2-eff2-3d70-bdcc-c8f0b41b10cb": {
+      "lastKnownName": "PRIZRAK228990",
+      "salt": "p7PsKldv+mkZNvM/gSJvgw\u003d\u003d",
+      "hash": "gaR/3c+WM18cGOvJU5bcY2NEfp77A7SODzJ2Y0koJW4\u003d",
+      "iterations": 310000,
+      "createdAt": "2026-11-04T18:17:36.901546048Z",
+      "lastLoginAt": "2026-11-04T18:59:16.554347145Z"
+    }
+  }
+}

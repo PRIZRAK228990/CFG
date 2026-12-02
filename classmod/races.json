@@ -1,0 +1,10 @@
+{
+  "enabled": false,
+  "requireBeforeClassSelection": true,
+  "requireBeforeSideSelection": true,
+  "definitions": [
+    "human|Human|Versatile and ambitious people adapted to many lands|",
+    "elf|Elf|Ancient race attuned to magic, forests and forgotten lore|",
+    "dwarf|Dwarf|Stubborn mountain folk known for craft, stone and steel|"
+  ]
+}

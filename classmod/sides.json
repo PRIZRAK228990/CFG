@@ -1,0 +1,8 @@
+{
+  "enabled": false,
+  "requireBeforeClassSelection": true,
+  "definitions": [
+    "alliance|Alliance|Lawful kingdom faction|classmod:textures/gui/sides/alliance.png",
+    "horde|Horde|Free clans and raiders|classmod:textures/gui/sides/horde.png"
+  ]
+}

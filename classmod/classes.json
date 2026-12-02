@@ -1,0 +1,757 @@
+{
+  "configVersion": 2,
+  "classes": [
+    {
+      "id": "engineer",
+      "displayName": "Инженер",
+      "description": "Мастер механизмов и технологий",
+      "tags": [
+        "Tech",
+        "Utility",
+        "TACZ"
+      ],
+      "passiveDescription": "",
+      "iconItem": "survival_instinct:hazmat_helmet",
+      "cardTexture": "classmod:textures/gui/card_default.png",
+      "accentColor": "#88A7DD",
+      "curatorOnly": false,
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.max_health",
+          "amount": 6.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "amount": 0.15,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "amount": -0.05,
+          "operation": "MULTIPLY_BASE"
+        }
+      ],
+      "starterKit": [
+        {
+          "item": "create:wrench",
+          "count": 1,
+          "slot": "0"
+        },
+        {
+          "item": "minecraft:stone_axe",
+          "count": 1,
+          "slot": "2"
+        },
+        {
+          "item": "minecraft:stone_pickaxe",
+          "count": 1,
+          "slot": "1"
+        },
+        {
+          "item": "tacz:modern_kinetic_gun",
+          "count": 1,
+          "slot": "0",
+          "nbt": "{GunId:\"tacz:p320\"}"
+        },
+        {
+          "item": "minecraft:bread",
+          "count": 8,
+          "slot": "4"
+        },
+        {
+          "item": "minecraft:leather_boots",
+          "count": 1,
+          "slot": "feet"
+        },
+        {
+          "item": "create:goggles",
+          "count": 1,
+          "slot": "head"
+        },
+        {
+          "item": "legendarysurvivaloverhaul:plaster",
+          "count": 5
+        },
+        {
+          "item": "tacz:ammo",
+          "count": 60,
+          "nbt": "{AmmoId:\"tacz:45acp\"}"
+        }
+      ],
+      "selectionCommands": [
+        {
+          "command": "clear @a patchouli:guide_book",
+          "executor": "server",
+          "elevated": true
+        },
+        {
+          "command": "clear @a parcool:parcool_guide",
+          "executor": "server",
+          "elevated": true
+        }
+      ],
+      "epicFightSkills": [],
+      "replaceEpicFightSkills": false,
+      "epicFightMode": "",
+      "epicFightStamina": -1.0,
+      "restrictions": [
+        {
+          "action": "use_item",
+          "idPrefixes": [
+            "hexcasting:staff"
+          ],
+          "message": "Слишком сложна для вашего восприятия!"
+        },
+        {
+          "action": "craft_result",
+          "idPrefixes": [
+            "curuos:spellbook"
+          ],
+          "message": "Магия противоречит законам физики и здравому смыслу!"
+        },
+        {
+          "action": "use_item",
+          "idPrefixes": [
+            "curios:spellbook"
+          ],
+          "message": "Магия противоречит законам физики и здравому смыслу!"
+        },
+        {
+          "action": "use_item",
+          "idPrefixes": [
+            "irons_spellbooks:scroll"
+          ],
+          "message": "Магия противоречит законам физики и здравому смыслу!"
+        }
+      ]
+    },
+    {
+      "id": "knight",
+      "displayName": "Рыцарь",
+      "description": "Агрессивный боец ближнего боя",
+      "tags": [
+        "Melee",
+        "Damage",
+        "Vanila"
+      ],
+      "passiveDescription": "",
+      "iconItem": "magistuarmory:armet",
+      "cardTexture": "classmod:textures/gui/card_default.png",
+      "accentColor": "#7C7D7B",
+      "curatorOnly": false,
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "amount": 0.2,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.max_health",
+          "amount": 5.0,
+          "operation": "ADDITION"
+        }
+      ],
+      "starterKit": [
+        {
+          "item": "magistuarmory:copper_claymore",
+          "count": 1,
+          "slot": "0"
+        },
+        {
+          "item": "minecraft:chainmail_chestplate",
+          "count": 1,
+          "slot": "chest"
+        },
+        {
+          "item": "minecraft:iron_leggings",
+          "count": 1,
+          "slot": "legs"
+        },
+        {
+          "item": "minecraft:chainmail_boots",
+          "count": 1,
+          "slot": "feet"
+        },
+        {
+          "item": "minecraft:bread",
+          "count": 12,
+          "slot": "1"
+        },
+        {
+          "item": "legendarysurvivaloverhaul:plaster",
+          "count": 5
+        }
+      ],
+      "selectionCommands": [
+        {
+          "command": "clear @a parcool:parcool_guide",
+          "executor": "server",
+          "elevated": true
+        },
+        {
+          "command": "clear @a patchouli:guide_book",
+          "executor": "server",
+          "elevated": true
+        }
+      ],
+      "epicFightSkills": [],
+      "replaceEpicFightSkills": false,
+      "epicFightMode": "",
+      "epicFightStamina": -1.0,
+      "restrictions": [
+        {
+          "action": "use_item",
+          "idPrefixes": [
+            "hexcasting:staff"
+          ],
+          "message": "Эта магия слишком сложна для вашего восприятия!"
+        },
+        {
+          "action": "use_item",
+          "idPrefixes": [
+            "tacz:"
+          ],
+          "message": "Рыцарский кодекс запрещает пороховое оружие!"
+        },
+        {
+          "action": "use_item",
+          "idPrefixes": [
+            "tacz:"
+          ],
+          "message": "Рыцарский кодекс запрещает пороховое оружие!"
+        },
+        {
+          "action": "use_item",
+          "idPrefixes": [
+            "tacz:"
+          ],
+          "message": "Рыцарский кодекс запрещает пороховое оружие!"
+        }
+      ]
+    },
+    {
+      "id": "occultist",
+      "displayName": "Оккультист",
+      "description": "Кровавый маг и жнец душ ",
+      "tags": [
+        "Melee",
+        "Mage",
+        "Iron\u0027s"
+      ],
+      "passiveDescription": "",
+      "iconItem": "irons_spellbooks:cultist_helmet",
+      "cardTexture": "classmod:textures/gui/card_default.png",
+      "accentColor": "#920000",
+      "curatorOnly": false,
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.max_health",
+          "amount": 6.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "minecraft:generic.armor",
+          "amount": -0.1,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "irons_spellbooks:blood_spell_power",
+          "amount": 0.05,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "amount": -0.15,
+          "operation": "MULTIPLY_BASE"
+        }
+      ],
+      "starterKit": [
+        {
+          "item": "simplymore:the_vessel_breach",
+          "count": 1,
+          "slot": "0"
+        },
+        {
+          "item": "minecraft:bread",
+          "count": 12,
+          "slot": "2"
+        },
+        {
+          "item": "legendarysurvivaloverhaul:plaster",
+          "count": 5
+        },
+        {
+          "item": "irons_spellbooks:cultist_helmet",
+          "count": 1,
+          "slot": "head"
+        }
+      ],
+      "selectionCommands": [
+        {
+          "command": "clear @a parcool:parcool_guide",
+          "executor": "server",
+          "elevated": true
+        },
+        {
+          "command": "clear @a patchouli:guide_book",
+          "executor": "server",
+          "elevated": true
+        }
+      ],
+      "epicFightSkills": [],
+      "replaceEpicFightSkills": false,
+      "epicFightMode": "",
+      "epicFightStamina": -1.0,
+      "restrictions": [
+        {
+          "action": "use_item",
+          "idPrefixes": [
+            "tacz:"
+          ],
+          "message": "Ваша вера отвергает огнестрельное оружие!"
+        },
+        {
+          "action": "interact_block",
+          "idPrefixes": [
+            "tacz:"
+          ],
+          "message": "Ваша вера отвергает огнестрельное оружие!"
+        },
+        {
+          "action": "craft_result",
+          "idPrefixes": [
+            "tacz:"
+          ],
+          "message": "Ваша вера отвергает огнестрельное оружие!"
+        },
+        {
+          "action": "use_item",
+          "idPrefixes": [
+            "hexcasting:staff"
+          ],
+          "message": "Эта магия слишком сложна для вашего восприятия!"
+        }
+      ]
+    },
+    {
+      "id": "Blood_mage",
+      "displayName": "Маг крови",
+      "description": "Быстрый боец дальней дистанции",
+      "tags": [
+        "Range",
+        "Mage",
+        "Blood Magic",
+        "Iron\u0027s"
+      ],
+      "passiveDescription": "",
+      "iconItem": "bloodmagic:livinghelmet",
+      "cardTexture": "classmod:textures/gui/card_default.png",
+      "accentColor": "#540000",
+      "curatorOnly": false,
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "amount": 0.1,
+          "operation": "MULTIPLY_TOTAL"
+        },
+        {
+          "attribute": "minecraft:generic.max_health",
+          "amount": -3.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "amount": -0.15,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "irons_spellbooks:blood_spell_power",
+          "amount": 0.15,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "irons_spellbooks:max_mana",
+          "amount": 0.05,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "amount": -0.05,
+          "operation": "MULTIPLY_BASE"
+        }
+      ],
+      "starterKit": [
+        {
+          "item": "irons_spellbooks:copper_spell_book",
+          "count": 1,
+          "slot": "8",
+          "nbt": "{GunId:\"tacz:springfield1873\"}"
+        },
+        {
+          "item": "minecraft:bread",
+          "count": 16
+        },
+        {
+          "item": "bloodmagic:sacrificialdagger",
+          "count": 1,
+          "slot": "0"
+        },
+        {
+          "item": "minecraft:chainmail_helmet",
+          "count": 1,
+          "slot": "head"
+        },
+        {
+          "item": "minecraft:leather_boots",
+          "count": 1,
+          "slot": "feet"
+        },
+        {
+          "item": "minecraft:bread",
+          "count": 1,
+          "slot": "1"
+        },
+        {
+          "item": "legendarysurvivaloverhaul:plaster",
+          "count": 5
+        }
+      ],
+      "selectionCommands": [
+        {
+          "command": "clear @a parcool:parcool_guide",
+          "executor": "server",
+          "elevated": true
+        },
+        {
+          "command": "clear @a patchouli:guide_book",
+          "executor": "server",
+          "elevated": true
+        },
+        {
+          "command": "createScroll devour 1",
+          "executor": "server",
+          "elevated": true
+        },
+        {
+          "command": "createScroll ray_of_siphoning 1",
+          "executor": "server",
+          "elevated": true
+        },
+        {
+          "command": "createScroll blood_needles 1",
+          "executor": "server",
+          "elevated": true
+        }
+      ],
+      "epicFightSkills": [],
+      "replaceEpicFightSkills": false,
+      "epicFightMode": "",
+      "epicFightStamina": -1.0,
+      "restrictions": [
+        {
+          "action": "use_item",
+          "idPrefixes": [
+            "hexcasting:staff"
+          ],
+          "message": "Эта магия слишком сложна для вашего восприятия!"
+        },
+        {
+          "action": "interact_block",
+          "idPrefixes": [
+            "tacz:"
+          ],
+          "message": "Ваша гордость не позволяет вам опуститься до использования огнестрела!"
+        },
+        {
+          "action": "craft_result",
+          "idPrefixes": [
+            "tacz:"
+          ],
+          "message": "Ваша гордость не позволяет вам опуститься до использования огнестрела!"
+        },
+        {
+          "action": "use_item",
+          "idPrefixes": [
+            "tacz:"
+          ],
+          "message": "Ваша гордость не позволяет вам опуститься до использования огнестрела!"
+        }
+      ]
+    },
+    {
+      "id": "mind_mage",
+      "displayName": "Маг Разума",
+      "description": "Маг паттернов и окружения",
+      "tags": [
+        "Range",
+        "Mage",
+        "Hex Casting"
+      ],
+      "passiveDescription": "",
+      "iconItem": "hexcasting:lens",
+      "cardTexture": "classmod:textures/gui/card_default.png",
+      "accentColor": "#650065",
+      "curatorOnly": false,
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "amount": 0.1,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.max_health",
+          "amount": -0.15,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "amount": -0.05,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.armor",
+          "amount": -0.25,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "hexcasting:scry_sight",
+          "amount": 0.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "hexcasting:media_consumption",
+          "amount": -0.5,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "hexcasting:ambit_radius",
+          "amount": 0.35,
+          "operation": "MULTIPLY_BASE"
+        }
+      ],
+      "starterKit": [
+        {
+          "item": "hexcasting:staff/mindsplice",
+          "count": 1,
+          "slot": "0",
+          "nbt": "{GunId:\"lradd:p250\"}"
+        },
+        {
+          "item": "hexcasting:focus",
+          "count": 1,
+          "slot": "1"
+        },
+        {
+          "item": "minecraft:leather_leggings",
+          "count": 1,
+          "slot": "legs"
+        },
+        {
+          "item": "minecraft:chainmail_boots",
+          "count": 1,
+          "slot": "feet"
+        },
+        {
+          "item": "minecraft:bread",
+          "count": 8,
+          "slot": "2"
+        },
+        {
+          "item": "hexcasting:amethyst_dust",
+          "count": 64,
+          "slot": "27"
+        },
+        {
+          "item": "hexcasting:amethyst_dust",
+          "count": 36,
+          "slot": "28"
+        },
+        {
+          "item": "legendarysurvivaloverhaul:plaster",
+          "count": 5
+        }
+      ],
+      "selectionCommands": [
+        {
+          "command": "clear @a parcool:parcool_guide",
+          "executor": "server",
+          "elevated": true
+        },
+        {
+          "command": "clear @a patchouli:guide_book",
+          "executor": "server",
+          "elevated": true
+        }
+      ],
+      "epicFightSkills": [],
+      "replaceEpicFightSkills": false,
+      "epicFightMode": "",
+      "epicFightStamina": -1.0,
+      "restrictions": [
+        {
+          "action": "craft_result",
+          "idPrefixes": [
+            "tacz:"
+          ],
+          "message": "Примитивное пороховое оружие ниже вашего интеллекта!"
+        },
+        {
+          "action": "craft_result",
+          "tags": [
+            "curios:spellbook"
+          ],
+          "message": "Примитивная магия ниже вашего интеллекта!"
+        },
+        {
+          "action": "use_item",
+          "tags": [
+            "curios:spellbook"
+          ],
+          "message": "Примитивная магия ниже вашего интеллекта!"
+        },
+        {
+          "action": "use_item",
+          "ids": [
+            "irons_spellbooks:scroll"
+          ],
+          "message": "Примитивная магия ниже вашего интеллекта!"
+        }
+      ]
+    },
+    {
+      "id": "dragonslayer",
+      "displayName": "Драконоборец",
+      "description": "Безжалостный охотник на драконов",
+      "tags": [
+        "Melee",
+        "Damage",
+        "Ice and Fire"
+      ],
+      "passiveDescription": "",
+      "iconItem": "iceandfire:armor_red_helmet",
+      "cardTexture": "classmod:textures/gui/card_default.png",
+      "accentColor": "#B47A41",
+      "curatorOnly": false,
+      "attributes": [
+        {
+          "attribute": "minecraft:generic.max_health",
+          "amount": 4.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "minecraft:generic.armor",
+          "amount": 2.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "minecraft:generic.armor_toughness",
+          "amount": 1.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "amount": -0.05,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "amount": 0.15,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "amount": 0.25,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "irons_spellbooks:max_mana",
+          "amount": -0.3,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "irons_spellbooks:spell_power",
+          "amount": -0.25,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "amount": -0.08,
+          "operation": "MULTIPLY_BASE"
+        }
+      ],
+      "starterKit": [
+        {
+          "item": "iceandfire:dragonbone_sword",
+          "count": 1,
+          "slot": "0"
+        },
+        {
+          "item": "minecraft:bread",
+          "count": 16,
+          "slot": "2"
+        },
+        {
+          "item": "minecraft:chainmail_boots",
+          "count": 1,
+          "slot": "feet"
+        },
+        {
+          "item": "legendarysurvivaloverhaul:plaster",
+          "count": 5
+        },
+        {
+          "item": "iceandfire:armor_red_helmet",
+          "count": 1,
+          "slot": "head"
+        }
+      ],
+      "selectionCommands": [
+        {
+          "command": "clear @a parcool:parcool_guide",
+          "executor": "server",
+          "elevated": true
+        },
+        {
+          "command": "clear @a patchouli:guide_book",
+          "executor": "server",
+          "elevated": true
+        }
+      ],
+      "epicFightSkills": [],
+      "replaceEpicFightSkills": true,
+      "epicFightMode": "",
+      "epicFightStamina": -1.0,
+      "restrictions": [
+        {
+          "action": "craft_result",
+          "idPrefixes": [
+            "tacz:"
+          ],
+          "message": "Ваша гордость не позволяет вам опуститься до использования огнестрела!"
+        },
+        {
+          "action": "use_item",
+          "idPrefixes": [
+            "hexcasting:staff"
+          ],
+          "message": "Эта магия слишком сложна для вашего восприятия!"
+        },
+        {
+          "action": "use_item",
+          "idPrefixes": [
+            "tacz:"
+          ],
+          "message": "Ваша гордость не позволяет вам опуститься до использования огнестрела!"
+        },
+        {
+          "action": "interact_block",
+          "idPrefixes": [
+            "tacz:"
+          ],
+          "message": "Ваша гордость не позволяет вам опуститься до использования огнестрела!"
+        }
+      ]
+    }
+  ]
+}
