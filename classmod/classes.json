@@ -101,12 +101,12 @@
           "idPrefixes": [
             "hexcasting:staff"
           ],
-          "message": "Слишком сложна для вашего восприятия!"
+          "message": "Слишком сложно для вашего восприятия!"
         },
         {
           "action": "craft_result",
           "idPrefixes": [
-            "curuos:spellbook"
+            "curios:spellbook"
           ],
           "message": "Магия противоречит законам физики и здравому смыслу!"
         },
